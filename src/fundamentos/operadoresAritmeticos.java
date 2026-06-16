@@ -3,8 +3,8 @@ import java.util.Scanner;
 
 public class operadoresAritmeticos {
     public static void main(String[] args){
-        int a = 0;
-        int b = 0;
+        int a;
+        int b;
 
         Scanner sc = new Scanner(System.in);
         System.out.println("ingresa primer numero: ");
