@@ -22,6 +22,7 @@ public class operadoresAritmeticos {
         System.out.println("Multiplicación: " + multiplicacion);
         System.out.println("División: " + division);
         System.out.println("Módulo: " + modulo);
+        sc.close();
     }
 
 }

@@ -27,6 +27,8 @@ public class ejercicio_1 {
         } else {
             System.out.println("No existen soluciones reales.");
         }
+
+        sc.close();
     }
 
 }
