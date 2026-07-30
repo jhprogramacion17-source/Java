@@ -26,7 +26,7 @@ public class problemaBuffer {
     // La solución:
         // Para solucionarlo, debes limpiar el buffer agregando un sc.nextLine() 
             // adicional justo después de leer el número entero.
-
+        sc.close();
     }
 
     // Método corregido para evitar el problema del buffer
@@ -45,5 +45,6 @@ public class problemaBuffer {
 
         System.out.println("Edad: " + edad);
         System.out.println("Nombre: " + nombre);
+        sc.close();
     }
 }
